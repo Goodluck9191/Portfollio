@@ -1,0 +1,19 @@
+import React from 'react'
+import Navbar from './components/Navbar.jsx'
+import Hero from './components/Hero.jsx'
+import Features from './components/Features.jsx'
+import Footer from './components/Footer.jsx'
+
+const App = () => {
+  return (
+    <div className='min-h-screen bg-slate-950 text-white overflow-hidden'>
+      <Navbar />
+      <Hero />
+      <Features />
+      <Footer />
+
+    </div>
+  )
+}
+
+export default App
