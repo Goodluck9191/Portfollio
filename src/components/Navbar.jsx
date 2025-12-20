@@ -20,7 +20,7 @@ const Navbar = () => {
 
                 {/* Navigation links */}
              
-                <div className='hidden  md:flex items-center space-x-6 lg:space-x-8'>
+                <div className='hidden  md:flex items-center space-x-6 lg:space-x-8 '>
                     <a href="#" className='text-gray-500 hover:text-white text-sm lg:text-base'>
                         Features
                     </a>
