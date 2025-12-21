@@ -120,7 +120,7 @@ const Hero = () => {
                 </div>
               </div>
               {/* Floating Cards */}
-              <div className={`hidden lg:block absolute bottom-4 right-4 transform translate-x-8 translate-y-8 w-72 ${currentFloatingCard.bgColor} backdrop-blur-xl rounded-lg p-4 border border-white/20 shadow-2xl`} >
+              <div className={`hidden lg:block absolute bottom-4 right-4 transform translate-x-8 translate-y-8 w-72 ${currentFloatingCard.bgColor} backdrop-blur-xl rounded-lg p-4 border border-white/20 shadow-2xl animate-in slide-in-from-left duration-300 delay-700`} >
                 <div className='flex items-center  space-x-2 mb-2'>
                   <div className={`w-6 h-6  ${currentFloatingCard.iconColor} flex items-center justify-center text-sm font-bold`}>{currentFloatingCard.icon}</div>
                   <span className={`text-sm text-left ${currentFloatingCard.textColor}`}>{currentFloatingCard.title}</span>
