@@ -4,7 +4,7 @@ import Hero from './components/Hero.jsx'
 import Features from './components/Features.jsx'
 import Footer from './components/Footer.jsx'
 import Pricing from './components/Pricing.jsx'
-
+import Testimonials from './components/Testimonials.jsx'
 const App = () => {
   return (
     <div className='min-h-screen bg-slate-950 text-white overflow-hidden'>
@@ -12,6 +12,7 @@ const App = () => {
       <Hero />
       <Features />
       <Pricing />
+      <Testimonials />
       <Footer />
 
     </div>
