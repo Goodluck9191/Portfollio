@@ -1,16 +1,46 @@
-# React + Vite
+# Landing page of CodeFlow(Code Editor)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+This is a responsive and modern website built using React, tailwind, and JavaScript.
 
-Currently, two official plugins are available:
+![HTML](https://img.shields.io/badge/HTML-5-orange)
+![CSS](https://img.shields.io/badge/CSS-3-blue)
+![JavaScript](https://img.shields.io/badge/JavaScript-ES6-yellow)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Table of Contents
+- About
+- Features
+- Demo
+- Installation
+- Usage
+- Technologies
+- Folder Structure
+- Contact
 
-## React Compiler
+## About
+This is a  landing page website project designed to for codeFlow. It includes a homepage, features, prices, and testimonials
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Features
+- Responsive design for all devices
+- Smooth scrolling navigation
+- Clean UI design
 
-## Expanding the ESLint configuration
+  ## Screenshot
+![Website Screenshot](screenshot.png)
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Installation
+
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/yourname/yourproject.git
+   cd yourproject
+
+
+## Technologies Used
+- React
+- Tailwindcss
+- JavaScript
+
+## Contact
+Created by: Goodluck  
+Email: goodluckpropser76@gmail.com  
+GitHub: https://github.com/Goodluck9191
